@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* layout utama */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* sidebar */
+.sidebar {
+  width: 220px;
+  background: #263bfe;
+  color: #fff;
+  padding: 30px 20px;
+}
+
+.logo {
+  margin-bottom: 40px;
+  font-size: 30px;
+  font-style: italic;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  font-size: 20px;
+}
+
+.menu li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: transform 0.3s ease, 0.3s ease;
+}
+.menu li:hover {
+  color: rgb(156, 156, 156);
+  transform: translateY(-2px);
+}
+
+/* content */
+.content {
+  flex: 1;
+  padding: 40px;
+  background: #f4f6ff;
+}
+
+.card-container {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+/* card */
+.card {
+  width: 250px;
+  padding: 30px;
+  border-radius: 15px;
+  background: #fff;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  margin-bottom: 15px;
+}
+
+.jumlah {
+  font-size: 28px;
+  font-weight: bold;
+  color: #263bfe;
+}
+
+/* warna pembeda */
+.poli-umum {
+  border-top: 5px solid #263bfe;
+}
+
+.poli-gigi {
+  border-top: 5px solid #00bfa6;
+}
+
+.poli-anak {
+  border-top: 5px solid #ff9800;
+}

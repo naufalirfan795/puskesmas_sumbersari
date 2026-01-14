@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Puskesmas</title>
+    <link rel="stylesheet" href="../css/user.css" />
+    <!-- feather icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+  </head>
+  <body>
+    <!-- navigasi start-->
+    <header>
+      <nav class="navbar" aria-label="Main Navigation">
+        <a href="#" class="navbar-logo">KitaSehat.</a>
+        <div class="navbar-nav">
+          <a href="#Home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="navbar-user">
+          <img src="../img/download.jpg" alt="" class="navbar-profile" />
+        </div>
+      </nav>
+    </header>
+    <!-- navigasi end-->
+    <!-- content home start -->
+    <section class="container-home" id="Home">
+      <div class="content">
+        <h1>Puskesmas Sumbersari</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus maxime,
+          quasi cumque doloribus placeat rem deserunt aliquam? Quasi hic,
+          mollitia soluta at unde, tempora minima autem quaerat architecto
+          labore magni.
+        </p>
+        <button type="button" onclick="openForm()">Pendaftaran</button>
+      </div>
+    </section>
+
+    <!-- form pendaftaran start -->
+    <div class="form-overlay" id="formPendaftaran">
+      <div class="form-card">
+        <h2>Form Pendaftaran Pasien</h2>
+
+        <form>
+          <input type="text" placeholder="Nama Lengkap" required />
+          <input type="text" placeholder="Tempat, Tanggal Lahir" required />
+          <textarea placeholder="Alamat Lengkap" required></textarea>
+
+          <select required>
+            <option value="">Jenis Kelamin</option>
+            <option>Laki-laki</option>
+            <option>Perempuan</option>
+          </select>
+
+          <!-- <input type="number" placeholder="NIK" required /> -->
+          <input type="tel" placeholder="Nomor HP" required />
+          <input type="email" placeholder="Email" required />
+
+          <textarea placeholder="Keluhan" required></textarea>
+
+          <select required>
+            <option value="">Pilih Poli</option>
+            <option>Poli Umum</option>
+            <option>Poli Gigi</option>
+            <option>Poli Anak</option>
+            <!-- <option>Poli Kandungan</option> -->
+          </select>
+
+          <div class="form-btn">
+            <button type="submit">Kirim</button>
+            <button type="button" onclick="closeForm()">Batal</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <!-- form pendaftaran end -->
+
+    <!-- content home end -->
+    <!-- content about start -->
+    <section class="container-about" id="about">
+      <div class="about">
+        <!-- KIRI -->
+        <img src="../img/logo.jpeg" alt="Logo Puskesmas" />
+
+        <!-- KANAN -->
+        <div class="about-content">
+          <h2>About</h2>
+          <h1>Puskesmas Sumbersari</h1>
+          <p>
+            Pusat Kesehatan Masyarakat (Puskesmas) adalah fasilitas pelayanan
+            kesehatan di Indonesia yang berperan sebagai ujung tombak pelayanan
+            kesehatan tingkat pertama. Puskesmas bertujuan menyelenggarakan
+            upaya kesehatan masyarakat (UKM) dan upaya kesehatan perorangan
+            (UKP) secara menyeluruh, terpadu, dan berkesinambungan. Dalam
+            pelaksanaannya, Puskesmas mengedepankan upaya promotif dan
+            preventif, seperti penyuluhan kesehatan, imunisasi, pemeriksaan
+            kesehatan berkala, serta pencegahan dan pengendalian penyakit, guna
+            meningkatkan kesadaran dan perilaku hidup sehat di masyarakat.
+            Selain itu, Puskesmas juga memberikan pelayanan kuratif dan
+            rehabilitatif dasar, termasuk pengobatan penyakit umum dan perawatan
+            kesehatan sederhana. Melalui pendekatan berbasis wilayah kerja dan
+            partisipasi masyarakat, Puskesmas berperan penting dalam mewujudkan
+            derajat kesehatan masyarakat yang optimal, adil, dan merata.
+          </p>
+          <h3>dr.Fitri Kinkin</h3>
+          <p>Kepala Puskesmas</p>
+        </div>
+      </div>
+    </section>
+    <!-- content about end -->
+
+    <!-- content services start -->
+    <section class="container-services" id="services">
+      <div class="services">
+        <!-- content Kiri -->
+        <div class="services-left">
+          <div class="services-header">
+            <h3>Services</h3>
+            <h1>Your Health, Our Priority</h1>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Incidunt
+              officia accusamus, culpa voluptatem sapiente reiciendis!
+            </p>
+          </div>
+          <div class="services-content">
+            <i data-feather="phone-call"></i>
+            <div>
+              <h3>Emergency Call</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel,
+                laudantium.
+              </p>
+            </div>
+          </div>
+          <div class="services-end">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
+              perspiciatis autem ut excepturi maxime at dignissimos asperiores
+              quos sequi, earum exercitationem molestias, dolorem, mollitia sit
+              minima fugiat fugit tempore iure!
+            </p>
+          </div>
+        </div>
+        <!-- content kanan -->
+        <img src="../img/foto.png" alt="" />
+      </div>
+    </section>
+
+    <!-- our services start -->
+    <section class="container-ourservices">
+      <div class="our-services">
+        <!-- list border services start -->
+        <div class="list-our-services">
+          <div class="ourservices">
+            <div class="birthing-header">
+              <i></i>
+              <h2>Birthing Care</h2>
+            </div>
+            <div class="birthing-content">
+              <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Voluptas voluptatem fugit ducimus enim atque. Nulla quia rerum
+                ut sunt, repellendus eaque iure nostrum tenetur earum velit
+                inventore error nobis commodi.
+              </p>
+            </div>
+          </div>
+          <div class="ourservices">
+            <div class="cancer-header">
+              <i></i>
+              <h2>Cancer Care</h2>
+            </div>
+            <div class="cancer-content">
+              <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Voluptas voluptatem fugit ducimus enim atque. Nulla quia rerum
+                ut sunt, repellendus eaque iure nostrum tenetur earum velit
+                inventore error nobis commodi.
+              </p>
+            </div>
+          </div>
+          <div class="ourservices">
+            <div class="orthopedics-header">
+              <i></i>
+              <h2>Orthopedics</h2>
+            </div>
+            <div class="orthopedics-content">
+              <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Voluptas voluptatem fugit ducimus enim atque. Nulla quia rerum
+                ut sunt, repellendus eaque iure nostrum tenetur earum velit
+                inventore error nobis commodi.
+              </p>
+            </div>
+          </div>
+          <div class="ourservices">
+            <div class="heart-header">
+              <i></i>
+              <h2>Heart Care</h2>
+            </div>
+            <div class="heart-content">
+              <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Voluptas voluptatem fugit ducimus enim atque. Nulla quia rerum
+                ut sunt, repellendus eaque iure nostrum tenetur earum velit
+                inventore error nobis commodi.
+              </p>
+            </div>
+          </div>
+          <div class="ourservices">
+            <div class="vaccine-header">
+              <i></i>
+              <h2>Vaccine</h2>
+            </div>
+            <div class="vaccine-content">
+              <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Voluptas voluptatem fugit ducimus enim atque. Nulla quia rerum
+                ut sunt, repellendus eaque iure nostrum tenetur earum velit
+                inventore error nobis commodi.
+              </p>
+            </div>
+          </div>
+          <div class="ourservices">
+            <div class="dental-header">
+              <i></i>
+              <h2>Dental Clinic</h2>
+            </div>
+            <div class="dental-content">
+              <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Voluptas voluptatem fugit ducimus enim atque. Nulla quia rerum
+                ut sunt, repellendus eaque iure nostrum tenetur earum velit
+                inventore error nobis commodi.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- list border services end -->
+      </div>
+    </section>
+    <!-- our services end -->
+    <!-- content contact start -->
+    <section class="container-contact" id="contact">
+      <div class="head-contact">
+        <h1>Contact <span>Us</span></h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore
+          placeat tempora odio, itaque assumenda nam.
+        </p>
+      </div>
+      <div class="contact-info">
+        <div class="location-info">
+          <i data-feather="map-pin"></i>
+          <h4>Main Location</h4>
+          <p>Puskesmas Sumbersari</p>
+          <p>Jl. Sumbersari, Kec. Ciparay, Kabupaten Bandung, 40381</p>
+        </div>
+        <div class="call-info">
+          <i data-feather="phone-call"></i>
+          <h4>Call Us</h4>
+          <p>0812-2286-5320</p>
+        </div>
+        <div class="hours-info">
+          <i data-feather="clock"></i>
+          <h4>Hours</h4>
+          <p>Senin-Sabtu: 08AM-13PM</p>
+        </div>
+      </div>
+      <!-- <div class="contact-button">
+        <a href="#">Find Nearest Location</a>
+      </div> -->
+    </section>
+    <!-- content contact end -->
+    <!-- footer start -->
+    <section class="container-footer">
+      <div class="footer">
+        <div class="logo-footer">
+          <h1>KitaSehat.</h1>
+        </div>
+        <div class="company">
+          <h2>Company</h2>
+          <p>Home</p>
+          <p>About</p>
+          <p>Services</p>
+          <p>Contact</p>
+        </div>
+        <div class="contact-us">
+          <h2>Contact Us</h2>
+          <p>FitriKinkin@gmail.com</p>
+          <p>0812-2286-5320</p>
+          <p>Jl. Sumbersari, Kec. Ciparay, Kabupaten Bandung, 40381</p>
+
+          <div class="svg-contact">
+            <a
+              href="https://wa.me/6281222865320"
+              target="_blank"
+              aria-label="WhatsApp"
+            >
+              <i data-feather="phone-call"></i>
+            </a>
+            <a
+              href="https://instagram.com/fiknocta"
+              target="_blank"
+              aria-label="Instagram"
+            >
+              <i data-feather="instagram"></i>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <i data-feather="twitter"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- footer end -->
+
+    <!-- feather icons -->
+    <script>
+      feather.replace();
+    </script>
+    <script src="../js/user.js"></script>
+  </body>
+</html>
